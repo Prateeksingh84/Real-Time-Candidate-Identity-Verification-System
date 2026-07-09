@@ -1,4 +1,4 @@
-# 🔍 Sherlock — AI Interview Candidate Identification System
+# 🔍 AI Interview Candidate Identification System
 
 > Real-time AI system that automatically identifies the interview candidate among all meeting participants, using multi-signal Bayesian fusion and LLM reasoning.
 
@@ -292,4 +292,3 @@ See [`docs/evaluation.md`](docs/evaluation.md) for full accuracy analysis and ed
 
 ---
 
-Built for Sherlock's technical challenge. Questions? Reach out at priya@sherlock.sh
