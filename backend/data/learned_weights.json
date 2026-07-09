@@ -1,0 +1,8 @@
+{
+    "name_match": 1.2,
+    "join_order": 0.9599999999999997,
+    "behavioral": 0.55,
+    "role_exclusion": 0.6900000000000002,
+    "transcript_mention": 0.1,
+    "display_name_semantic": 0.18000000000000008
+}
